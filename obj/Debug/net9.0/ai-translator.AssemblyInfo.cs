@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ai-translator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+239ca3228f6ad3f9087a31cea0629ae433ffa36f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+997c7060acc622d2b8d42ab7b88b4cec196dcfcf")]
 [assembly: System.Reflection.AssemblyProductAttribute("ai-translator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ai-translator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

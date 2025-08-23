@@ -23,3 +23,12 @@ C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlo
 C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
 C:\Erling\Kode\ai-translator\obj\Debug\net9.0\ai-translator.csproj.AssemblyReference.cache
 C:\Erling\Kode\ai-translator\obj\Debug\net9.0\ai-trans.1C84A1FE.Up2Date
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Logging.Console.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Erling\Kode\ai-translator\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
